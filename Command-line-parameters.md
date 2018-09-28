@@ -46,7 +46,7 @@ The same list can be obtained from the command line running the following comman
 
     [mesh_name]
 
-          the mesh_name argument represents the triangular mesh (in .tri format).
+          the mesh_name argument represents the triangular mesh (in .tri or .off format).
 
 ##   EXAMPLE: 
 
